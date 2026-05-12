@@ -1,0 +1,112 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profilePic": "src/assets/picture1.png",
+      "image": "src/assets/image1.jpg",
+      "caption": "Enjoying the sunset 🌅",
+      "likes": 245,
+      "comments": 18,
+      "time": "2 hours ago"
+    },
+    {
+      "id": "2",
+      "username": "emma_watson",
+      "profilePic": "src/assets/picture-2.png",
+      "image": "src/assets/image2.jpg",
+      "caption": "Coffee and coding ☕💻",
+      "likes": 532,
+      "comments": 42,
+      "time": "4 hours ago"
+    },
+    {
+      "id": "3",
+      "username": "alex_23",
+      "profilePic": "src/assets/picture-3.png",
+      "image": "src/assets/image3.jpg",
+      "caption": "Weekend vibes ✨",
+      "likes": 389,
+      "comments": 27,
+      "time": "6 hours ago"
+    },
+    {
+      "id": "4",
+      "username": "sophia_art",
+      "profilePic": "src/assets/picture4.png",
+      "image": "src/assets/image4.jpg",
+      "caption": "New painting completed 🎨",
+      "likes": 741,
+      "comments": 63,
+      "time": "8 hours ago"
+    },
+    {
+      "id": "5",
+      "username": "travel_with_me",
+      "profilePic": "src/assets/picture5.png",
+      "image": "src/assets/image5.jpg",
+      "caption": "Exploring mountains 🏔️",
+      "likes": 1024,
+      "comments": 95,
+      "time": "1 day ago"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "priyadharshini",
+    "profilePic": "src/assets/story-3.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "5",
+      "username": "travel_with_me",
+      "profilePic": "src/assets/picture5.png"
+    },
+    {
+      "id": "4",
+      "username": "sophia_art",
+      "profilePic": "src/assets/picture4.png"
+    },
+    {
+      "id": "3",
+      "username": "alex_23",
+      "profilePic": "src/assets/picture-3.png"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profilePic": "src/assets/picture1.png",
+      "image": "/src/assets/story-3.jpg"
+    },
+    {
+      "id": "2",
+      "username": "emma_watson",
+      "profilePic": "src/assets/picture-2.png",
+      "image": "/src/assets/story-2.webp"
+    },
+    {
+      "id": "3",
+      "username": "alex_23",
+      "profilePic": "src/assets/picture-3.png",
+      "image": "/src/assets/story-1.png"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profilePic": "src/assets/picture1.png"
+    },
+    {
+      "id": "n7L2xFkoVNg",
+      "username": "sophia_art"
+    },
+    {
+      "id": "R8XeMzsYFvg",
+      "username": "travel_with_me"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
