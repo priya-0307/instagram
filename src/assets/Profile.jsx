@@ -65,7 +65,7 @@ function Profile() {
        {follower.username}
        <button className="btn btn-secondary ms-auto" onClick={()=>{handleUnfollow(follower.id)}}>UnFollow</button>
       </div>)):(
-        <div>Loading...</div>
+        <div>Loading page....</div>
       )}
     </div>
   )
